@@ -34,7 +34,7 @@ a map of the market, not a guarantee.
    and keeps postings whose parent category is *Data Science* or whose title names a data
    function.
 2. **Extract.** Each posting's HTML description is stripped to plain text and matched
-   against a 49-entry tool dictionary using explicit regex patterns. Patterns are
+   against a 47-entry tool dictionary using explicit regex patterns. Patterns are
    deliberately conservative — a posting has to name the tool, not imply it, or every
    frequency inflates. `R` uses word boundaries so it does not match inside other words.
 3. **Compare.** Skill frequency overall, then split by title family (analyst / engineer /
