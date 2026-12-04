@@ -1,0 +1,97 @@
+{
+  "postings_loaded": 650,
+  "postings_after_role_filter": 650,
+  "postings_scored": 650,
+  "postings_dropped_short_text": 0,
+  "median_description_chars": 4245,
+  "employment_types": {
+    "Full Time": 485,
+    "Contractor": 139,
+    "Intern": 9,
+    "Temporary": 9,
+    "Part Time": 5,
+    "Other": 3
+  },
+  "family_counts": {
+    "other": 258,
+    "engineer": 223,
+    "analyst": 136,
+    "scientist": 33
+  },
+  "postings_with_usd_salary": 174,
+  "median_salary_usd": 136250,
+  "top_skills": [
+    {
+      "rank": 1,
+      "skill": "communication",
+      "postings": 357,
+      "pct_of_postings": 54.9
+    },
+    {
+      "rank": 2,
+      "skill": "Python",
+      "postings": 293,
+      "pct_of_postings": 45.1
+    },
+    {
+      "rank": 3,
+      "skill": "SQL",
+      "postings": 275,
+      "pct_of_postings": 42.3
+    },
+    {
+      "rank": 4,
+      "skill": "stakeholders",
+      "postings": 264,
+      "pct_of_postings": 40.6
+    },
+    {
+      "rank": 5,
+      "skill": "Machine learning",
+      "postings": 195,
+      "pct_of_postings": 30.0
+    },
+    {
+      "rank": 6,
+      "skill": "AWS",
+      "postings": 151,
+      "pct_of_postings": 23.2
+    },
+    {
+      "rank": 7,
+      "skill": "Azure",
+      "postings": 149,
+      "pct_of_postings": 22.9
+    },
+    {
+      "rank": 8,
+      "skill": "Power BI",
+      "postings": 131,
+      "pct_of_postings": 20.2
+    },
+    {
+      "rank": 9,
+      "skill": "dashboards",
+      "postings": 131,
+      "pct_of_postings": 20.2
+    },
+    {
+      "rank": 10,
+      "skill": "Data modeling",
+      "postings": 117,
+      "pct_of_postings": 18.0
+    }
+  ],
+  "seniority_counts": {
+    "Senior": 352,
+    "Mid-level": 239,
+    "Entry-level": 40,
+    "Manager, Senior": 5,
+    "Manager": 3,
+    "Senior, Manager": 3,
+    "Director": 2,
+    "Director, Executive": 2,
+    "Mid-level, Senior": 2,
+    "Executive": 2
+  }
+}

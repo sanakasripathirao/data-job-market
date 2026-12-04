@@ -1,0 +1,48 @@
+rank,skill,postings,pct_of_postings
+1,communication,357,54.9
+2,Python,293,45.1
+3,SQL,275,42.3
+4,stakeholders,264,40.6
+5,Machine learning,195,30.0
+6,AWS,151,23.2
+7,Azure,149,22.9
+8,Power BI,131,20.2
+9,dashboards,131,20.2
+10,Data modeling,117,18.0
+11,Databricks,112,17.2
+12,REST API,106,16.3
+13,Git,103,15.8
+14,R,95,14.6
+15,Statistics,88,13.5
+16,Excel,86,13.2
+17,GCP,84,12.9
+18,ETL,77,11.8
+19,Data warehouse,73,11.2
+20,Spark,70,10.8
+21,Snowflake,66,10.2
+22,Tableau,53,8.2
+23,Docker,48,7.4
+24,A/B testing,48,7.4
+25,Kubernetes,46,7.1
+26,dbt,43,6.6
+27,BigQuery,42,6.5
+28,Salesforce,41,6.3
+29,Airflow,40,6.2
+30,Java,37,5.7
+31,Looker,33,5.1
+32,Redshift,33,5.1
+33,SQL Server,33,5.1
+34,JavaScript,31,4.8
+35,PyTorch,29,4.5
+36,Kafka,28,4.3
+37,PostgreSQL,28,4.3
+38,scikit-learn,23,3.5
+39,Pandas,22,3.4
+40,TensorFlow,22,3.4
+41,NumPy,15,2.3
+42,Scala,13,2.0
+43,MongoDB,11,1.7
+44,SAS,11,1.7
+45,MATLAB,2,0.3
+46,VBA,2,0.3
+47,Jupyter,0,0.0

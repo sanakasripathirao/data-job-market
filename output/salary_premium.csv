@@ -1,0 +1,12 @@
+skill,n_with,n_without,median_with_usd,median_without_usd,premium_pct
+Machine learning,46,128,160232,121250,32.2
+Python,79,95,148500,115000,29.1
+AWS,29,145,150000,126000,19.0
+SQL,82,92,139825,125312,11.6
+Statistics,34,140,144100,132331,8.9
+Data modeling,34,140,131000,138250,-5.2
+stakeholders,84,90,127100,140000,-9.2
+dashboards,31,143,120000,139650,-14.1
+communication,126,48,128600,154250,-16.6
+Power BI,27,147,112500,140000,-19.6
+Excel,27,147,106550,140000,-23.9
