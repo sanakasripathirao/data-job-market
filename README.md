@@ -4,6 +4,9 @@
 family, see the pay premium by skill and what changes with seniority. No JavaScript; the
 tabs are CSS-only and the bars are CSS widths.
 
+**[Portfolio write-up →](https://sanakasripathirao.github.io/#work)** · the same analysis
+in one screen, next to the other two projects.
+
 **Question:** "Data" is one job title covering several different jobs. Do the postings
 actually differ in what they ask for, or does everyone want the same stack?
 
