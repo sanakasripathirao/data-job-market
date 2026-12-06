@@ -1,5 +1,9 @@
 # Data Job Market: What Postings Actually Ask For
 
+**[Live dashboard →](https://sanakasripathirao.github.io/job-market/)** — filter by role
+family, see the pay premium by skill and what changes with seniority. No JavaScript; the
+tabs are CSS-only and the bars are CSS widths.
+
 **Question:** "Data" is one job title covering several different jobs. Do the postings
 actually differ in what they ask for, or does everyone want the same stack?
 
